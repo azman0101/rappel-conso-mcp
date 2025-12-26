@@ -1,5 +1,5 @@
 httpx==0.28.1
-fastmcp==2.13.0.1
+fastmcp==2.14.0
 uvicorn[standard]==0.38.0
 uv==0.9.6
 # Notes:
